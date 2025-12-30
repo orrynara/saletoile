@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# SPA fallback (직접 URL로 들어가도 index.html로 라우팅)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
